@@ -63,6 +63,7 @@
 			"className": "Fighter",
 			"classSource": "PHB",
 			"page": 2,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Knight|Fighter||Knight (UA)|UAFighter|3",
 				"Noble Cavalry|Fighter||Knight (UA)|UAFighter|7",

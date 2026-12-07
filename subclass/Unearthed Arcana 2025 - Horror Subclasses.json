@@ -41,6 +41,7 @@
 			"className": "Bard",
 			"classSource": "XPHB",
 			"page": 3,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -77,6 +78,7 @@
 			"className": "Cleric",
 			"classSource": "XPHB",
 			"page": 4,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -129,6 +131,7 @@
 			"className": "Warlock",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -191,6 +194,7 @@
 			"className": "Ranger",
 			"classSource": "XPHB",
 			"page": 5,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -234,6 +238,7 @@
 			"className": "Rogue",
 			"classSource": "XPHB",
 			"page": 6,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"innate": {
@@ -273,6 +278,7 @@
 			"className": "Artificer",
 			"classSource": "XUA2025EberronUpdates",
 			"page": 1,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -328,6 +334,7 @@
 			"className": "Sorcerer",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -388,6 +395,7 @@
 			"className": "Warlock",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {

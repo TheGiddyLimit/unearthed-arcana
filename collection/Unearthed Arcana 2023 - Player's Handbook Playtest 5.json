@@ -32,6 +32,7 @@
 			"name": "Barbarian",
 			"source": "XUA2023PlayersHandbookP5",
 			"page": 15,
+			"isReprinted": true,
 			"classGroup": [
 				"warrior"
 			],
@@ -307,6 +308,7 @@
 			"name": "Fighter",
 			"source": "XUA2023PlayersHandbookP5",
 			"page": 20,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 10
@@ -512,6 +514,7 @@
 			"name": "Sorcerer",
 			"source": "XUA2023PlayersHandbookP5",
 			"page": 24,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 6
@@ -1055,6 +1058,7 @@
 			"name": "Warlock",
 			"source": "XUA2023PlayersHandbookP5",
 			"page": 31,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 8
@@ -1509,6 +1513,7 @@
 			"name": "Wizard",
 			"source": "XUA2023PlayersHandbookP5",
 			"page": 39,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 6
@@ -2080,6 +2085,7 @@
 			"className": "Fighter",
 			"classSource": "XUA2023PlayersHandbookP5",
 			"page": 18,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Champion|Fighter|XUA2023PlayersHandbookP5|Champion|XUA2023PlayersHandbookP5|3",
 				"Additional Fighting Style|Fighter|XUA2023PlayersHandbookP5|Champion|XUA2023PlayersHandbookP5|6",
@@ -2095,6 +2101,7 @@
 			"className": "Sorcerer",
 			"classSource": "XUA2023PlayersHandbookP5",
 			"page": 29,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Draconic Sorcerer|Sorcerer|XUA2023PlayersHandbookP5|Draconic|XUA2023PlayersHandbookP5|3",
 				"Elemental Affinity|Sorcerer|XUA2023PlayersHandbookP5|Draconic|XUA2023PlayersHandbookP5|6",
@@ -2109,6 +2116,7 @@
 			"className": "Wizard",
 			"classSource": "XUA2023PlayersHandbookP5",
 			"page": 43,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Evoker|Wizard|XUA2023PlayersHandbookP5|Evoker|XUA2023PlayersHandbookP5|3",
 				"Potent Cantrip|Wizard|XUA2023PlayersHandbookP5|Evoker|XUA2023PlayersHandbookP5|6",
@@ -2123,6 +2131,7 @@
 			"className": "Warlock",
 			"classSource": "XUA2023PlayersHandbookP5",
 			"page": 37,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Fiend Patron|Warlock|XUA2023PlayersHandbookP5|Fiend|XUA2023PlayersHandbookP5|3",
 				"Dark One's Own Luck|Warlock|XUA2023PlayersHandbookP5|Fiend|XUA2023PlayersHandbookP5|6",
@@ -2137,6 +2146,7 @@
 			"className": "Barbarian",
 			"classSource": "XUA2023PlayersHandbookP5",
 			"page": 18,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Path of the Berserker|Barbarian|XUA2023PlayersHandbookP5|Berserker|XUA2023PlayersHandbookP5|3",
 				"Mindless Rage|Barbarian|XUA2023PlayersHandbookP5|Berserker|XUA2023PlayersHandbookP5|6",

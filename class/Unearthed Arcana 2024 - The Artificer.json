@@ -33,6 +33,7 @@
 			"name": "Artificer",
 			"source": "XUA2024Artificer",
 			"page": 1,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Artificer|XUA2025EberronUpdates"
 			],
@@ -649,6 +650,7 @@
 			"className": "Artificer",
 			"classSource": "XUA2024Artificer",
 			"page": 6,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Alchemist|Artificer|XUA2025EberronUpdates|XUA2025EberronUpdates"
 			],
@@ -723,6 +725,7 @@
 			"className": "Artificer",
 			"classSource": "XUA2024Artificer",
 			"page": 8,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Armorer|Artificer|XUA2025EberronUpdates|XUA2025EberronUpdates"
 			],
@@ -779,6 +782,7 @@
 			"className": "Artificer",
 			"classSource": "XUA2024Artificer",
 			"page": 10,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Artillerist|Artificer|XUA2025EberronUpdates|XUA2025EberronUpdates"
 			],
@@ -835,6 +839,7 @@
 			"className": "Artificer",
 			"classSource": "XUA2024Artificer",
 			"page": 11,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Battle Smith|Artificer|XUA2025EberronUpdates|XUA2025EberronUpdates"
 			],

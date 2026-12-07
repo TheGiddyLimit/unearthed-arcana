@@ -50,6 +50,7 @@
 			"className": "Fighter",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Arcane Archer",
 				"source": "XUA2025ArcaneSubclasses",
@@ -74,6 +75,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 5,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -144,6 +146,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 6,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -221,6 +224,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -322,6 +326,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 9,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {

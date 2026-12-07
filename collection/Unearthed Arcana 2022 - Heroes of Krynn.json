@@ -34,6 +34,7 @@
 			"className": "Sorcerer",
 			"classSource": "PHB",
 			"page": 2,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"name": "Full Moon",

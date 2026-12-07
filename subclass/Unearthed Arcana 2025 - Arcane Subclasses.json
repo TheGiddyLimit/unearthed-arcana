@@ -106,6 +106,7 @@
 			"className": "Cleric",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -178,6 +179,7 @@
 			"className": "Fighter",
 			"classSource": "XPHB",
 			"page": 2,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Arcane Archer|Fighter|XPHB|XUA2025ArcaneUpdates"
 			],
@@ -235,6 +237,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -305,6 +308,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 8,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -437,6 +441,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 9,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {
@@ -519,6 +524,7 @@
 			"className": "Monk",
 			"classSource": "XPHB",
 			"page": 4,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Tattooed Warrior|Monk|XPHB|XUA2025ArcaneUpdates"
 			],
@@ -537,6 +543,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 10,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {

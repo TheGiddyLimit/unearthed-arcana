@@ -31,8 +31,9 @@
 			"className": "Druid",
 			"classSource": "XPHB",
 			"page": 3,
+			"isReprinted": true,
 			"reprintedAs": [
-				"Titan|Druid|XPHB|XUA2026VillainousOptionsUpdates"
+				"Titan|Druid|XPHB|XUA2026VillainousOptionsUpdate"
 			],
 			"additionalSpells": [
 				{
@@ -77,8 +78,9 @@
 			"className": "Sorcerer",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"reprintedAs": [
-				"Demonic|Sorcerer|XPHB|XUA2026VillainousOptionsUpdates"
+				"Demonic|Sorcerer|XPHB|XUA2026VillainousOptionsUpdate"
 			],
 			"additionalSpells": [
 				{
@@ -141,8 +143,9 @@
 			"className": "Fighter",
 			"classSource": "XPHB",
 			"page": 6,
+			"isReprinted": true,
 			"reprintedAs": [
-				"Hell Knight|Fighter|XPHB|XUA2026VillainousOptionsUpdates"
+				"Hell Knight|Fighter|XPHB|XUA2026VillainousOptionsUpdate"
 			],
 			"subclassFeatures": [
 				"Hell Knight|Fighter|XPHB|Hell Knight|XUA2026VillainousOptions|3|XUA2026VillainousOptions",

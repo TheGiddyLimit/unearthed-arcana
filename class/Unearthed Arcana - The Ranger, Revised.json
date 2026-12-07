@@ -741,6 +741,7 @@
 			"className": "Ranger (Revised)",
 			"classSource": "UATheRangerRevised",
 			"page": 7,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"known": {

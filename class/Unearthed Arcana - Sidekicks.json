@@ -36,6 +36,7 @@
 			"name": "Expert Sidekick",
 			"source": "UASidekicks",
 			"page": 3,
+			"isReprinted": true,
 			"isSidekick": true,
 			"classFeatures": [
 				"Sidekick Class|Expert Sidekick|UASidekicks|1",
@@ -75,6 +76,7 @@
 			"name": "Spellcaster Sidekick",
 			"source": "UASidekicks",
 			"page": 4,
+			"isReprinted": true,
 			"isSidekick": true,
 			"cantripProgression": [
 				3,
@@ -518,6 +520,7 @@
 			"name": "Warrior Sidekick",
 			"source": "UASidekicks",
 			"page": 2,
+			"isReprinted": true,
 			"isSidekick": true,
 			"classFeatures": [
 				"Sidekick Class|Warrior Sidekick|UASidekicks|1",

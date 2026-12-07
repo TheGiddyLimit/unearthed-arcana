@@ -100,6 +100,7 @@
 			"className": "Barbarian",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"ability": "wis",
@@ -134,6 +135,7 @@
 			"className": "Barbarian",
 			"classSource": "XPHB",
 			"page": 2,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Path of the Storm Herald|Barbarian|XPHB|Storm Herald|XUA2025SubclassesUpdate|3|XUA2025SubclassesUpdate",
 				"Storm Soul|Barbarian|XPHB|Storm Herald|XUA2025SubclassesUpdate|6|XUA2025SubclassesUpdate",
@@ -149,6 +151,7 @@
 			"className": "Monk",
 			"classSource": "XPHB",
 			"page": 4,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Warrior of Intoxication|Monk|XPHB|Intoxication|XUA2025SubclassesUpdate|3|XUA2025SubclassesUpdate",
 				"Tipsy Sway|Monk|XPHB|Intoxication|XUA2025SubclassesUpdate|6|XUA2025SubclassesUpdate",

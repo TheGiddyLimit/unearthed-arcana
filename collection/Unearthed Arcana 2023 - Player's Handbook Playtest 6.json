@@ -32,6 +32,7 @@
 			"name": "Bard",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 1,
+			"isReprinted": true,
 			"classGroup": [
 				"expert"
 			],
@@ -741,6 +742,7 @@
 			"name": "Cleric",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 9,
+			"isReprinted": true,
 			"classGroup": [
 				"priest"
 			],
@@ -1211,6 +1213,7 @@
 			"name": "Druid",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 17,
+			"isReprinted": true,
 			"classGroup": [
 				"priest"
 			],
@@ -1698,6 +1701,7 @@
 			"name": "Monk",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 25,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 8
@@ -2160,6 +2164,7 @@
 			"name": "Paladin",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 32,
+			"isReprinted": true,
 			"classGroup": [
 				"priest"
 			],
@@ -2522,6 +2527,7 @@
 			"name": "Ranger",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 41,
+			"isReprinted": true,
 			"classGroup": [
 				"expert"
 			],
@@ -2900,6 +2906,7 @@
 			"name": "Rogue",
 			"source": "XUA2023PlayersHandbookP6",
 			"page": 48,
+			"isReprinted": true,
 			"classGroup": [
 				"expert"
 			],
@@ -3419,6 +3426,7 @@
 			"className": "Rogue",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 52,
+			"isReprinted": true,
 			"spellcastingAbility": "int",
 			"casterProgression": "1/3",
 			"preparedSpellsProgression": [
@@ -3725,6 +3733,7 @@
 			"className": "Rogue",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 53,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Assassin|Rogue|XUA2023PlayersHandbookP6|Assassin|XUA2023PlayersHandbookP6|3",
 				"Infiltration Expertise|Rogue|XUA2023PlayersHandbookP6|Assassin|XUA2023PlayersHandbookP6|9",
@@ -3739,6 +3748,7 @@
 			"className": "Ranger",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 44,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Beast Master|Ranger|XUA2023PlayersHandbookP6|Beast|XUA2023PlayersHandbookP6|3",
 				"Exceptional Training|Ranger|XUA2023PlayersHandbookP6|Beast|XUA2023PlayersHandbookP6|7",
@@ -3753,6 +3763,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 21,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Circle of the Land|Druid|XUA2023PlayersHandbookP6|Land|XUA2023PlayersHandbookP6|3",
 				"Natural Recovery|Druid|XUA2023PlayersHandbookP6|Land|XUA2023PlayersHandbookP6|6",
@@ -3767,6 +3778,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 23,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Circle of the Moon|Druid|XUA2023PlayersHandbookP6|Moon|XUA2023PlayersHandbookP6|3",
 				"Improved Circle Forms|Druid|XUA2023PlayersHandbookP6|Moon|XUA2023PlayersHandbookP6|6",
@@ -3781,6 +3793,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 24,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -3820,6 +3833,7 @@
 			"className": "Bard",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 5,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"College of Dance|Bard|XUA2023PlayersHandbookP6|Dance|XUA2023PlayersHandbookP6|3",
 				"Leading Evasion|Bard|XUA2023PlayersHandbookP6|Dance|XUA2023PlayersHandbookP6|6",
@@ -3834,6 +3848,7 @@
 			"className": "Bard",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 6,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"College of Glamour|Bard|XUA2023PlayersHandbookP6|Glamour|XUA2023PlayersHandbookP6|3",
 				"Mantle of Majesty|Bard|XUA2023PlayersHandbookP6|Glamour|XUA2023PlayersHandbookP6|6",
@@ -3847,6 +3862,7 @@
 			"className": "Bard",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 7,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"College of Lore|Bard|XUA2023PlayersHandbookP6|Lore|XUA2023PlayersHandbookP6|3",
 				"Magical Discoveries|Bard|XUA2023PlayersHandbookP6|Lore|XUA2023PlayersHandbookP6|6",
@@ -3860,6 +3876,7 @@
 			"className": "Bard",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 7,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"College of Valor|Bard|XUA2023PlayersHandbookP6|Valor|XUA2023PlayersHandbookP6|3",
 				"Extra Attack|Bard|XUA2023PlayersHandbookP6|Valor|XUA2023PlayersHandbookP6|6",
@@ -3873,6 +3890,7 @@
 			"className": "Ranger",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 46,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -3908,6 +3926,7 @@
 			"className": "Ranger",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 47,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Hunter|Ranger|XUA2023PlayersHandbookP6|Hunter|XUA2023PlayersHandbookP6|3",
 				"Defensive Tactics|Ranger|XUA2023PlayersHandbookP6|Hunter|XUA2023PlayersHandbookP6|7",
@@ -3922,6 +3941,7 @@
 			"className": "Cleric",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 13,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -3959,6 +3979,7 @@
 			"className": "Cleric",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 14,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -3996,6 +4017,7 @@
 			"className": "Paladin",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 36,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -4036,6 +4058,7 @@
 			"className": "Paladin",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 37,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -4076,6 +4099,7 @@
 			"className": "Paladin",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 37,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -4116,6 +4140,7 @@
 			"className": "Paladin",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 37,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -4156,6 +4181,7 @@
 			"className": "Rogue",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 53,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Swashbuckler|Rogue|XUA2023PlayersHandbookP6|Swashbuckler|XUA2023PlayersHandbookP6|3",
 				"Panache|Rogue|XUA2023PlayersHandbookP6|Swashbuckler|XUA2023PlayersHandbookP6|9",
@@ -4170,6 +4196,7 @@
 			"className": "Rogue",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 54,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Thief|Rogue|XUA2023PlayersHandbookP6|Thief|XUA2023PlayersHandbookP6|3",
 				"Supreme Sneak|Rogue|XUA2023PlayersHandbookP6|Thief|XUA2023PlayersHandbookP6|9",
@@ -4184,6 +4211,7 @@
 			"className": "Cleric",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 15,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -4221,6 +4249,7 @@
 			"className": "Cleric",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 16,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -4258,6 +4287,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 29,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Warrior of Shadow|Monk|XUA2023PlayersHandbookP6|Shadow|XUA2023PlayersHandbookP6|3",
 				"Shadow Step|Monk|XUA2023PlayersHandbookP6|Shadow|XUA2023PlayersHandbookP6|6",
@@ -4272,6 +4302,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 30,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Warrior of the Elements|Monk|XUA2023PlayersHandbookP6|Elements|XUA2023PlayersHandbookP6|3",
 				"Enviromental Burst|Monk|XUA2023PlayersHandbookP6|Elements|XUA2023PlayersHandbookP6|6",
@@ -4286,6 +4317,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP6",
 			"page": 31,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Warrior of the Hand|Monk|XUA2023PlayersHandbookP6|Hand|XUA2023PlayersHandbookP6|3",
 				"Wholeness of Body|Monk|XUA2023PlayersHandbookP6|Hand|XUA2023PlayersHandbookP6|6",

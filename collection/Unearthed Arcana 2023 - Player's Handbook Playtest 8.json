@@ -35,6 +35,7 @@
 			"name": "Barbarian",
 			"source": "XUA2023PlayersHandbookP8",
 			"page": 1,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 12
@@ -309,6 +310,7 @@
 			"name": "Druid",
 			"source": "XUA2023PlayersHandbookP8",
 			"page": 17,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 8
@@ -815,6 +817,7 @@
 			"name": "Monk",
 			"source": "XUA2023PlayersHandbookP8",
 			"page": 25,
+			"isReprinted": true,
 			"hd": {
 				"number": 1,
 				"faces": 8
@@ -1334,6 +1337,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 11,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Circle of the Land",
 				"source": "XUA2023PlayersHandbookP6",
@@ -1349,6 +1353,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 11,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -1383,6 +1388,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 11,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Circle of the Sea",
 				"source": "XUA2023PlayersHandbookP6",
@@ -1398,6 +1404,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 11,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Circle of Stars",
 				"source": "TCE",
@@ -1413,6 +1420,7 @@
 			"className": "Barbarian",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 5,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Path of the Berserker",
 				"source": "XUA2023PlayersHandbookP7",
@@ -1428,6 +1436,7 @@
 			"className": "Barbarian",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 5,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Path of the Wild Heart",
 				"source": "XUA2023PlayersHandbookP7",
@@ -1443,6 +1452,7 @@
 			"className": "Barbarian",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 5,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Path of the World Tree|Barbarian|XUA2023PlayersHandbookP8|World Tree|XUA2023PlayersHandbookP8|3",
 				"Branches of the Tree|Barbarian|XUA2023PlayersHandbookP8|World Tree|XUA2023PlayersHandbookP8|6",
@@ -1457,6 +1467,7 @@
 			"className": "Barbarian",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 5,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Path of the Zealot",
 				"source": "XUA2023PlayersHandbookP7",
@@ -1472,6 +1483,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 17,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Way of Mercy",
 				"source": "TCE",
@@ -1487,6 +1499,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 5,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Warrior of Shadow",
 				"source": "XUA2023PlayersHandbookP6",
@@ -1502,6 +1515,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 5,
+			"isReprinted": true,
 			"_copy": {
 				"name": "Warrior of the Elements",
 				"source": "XUA2023PlayersHandbookP6",
@@ -1517,6 +1531,7 @@
 			"className": "Monk",
 			"classSource": "XUA2023PlayersHandbookP8",
 			"page": 17,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Warrior of the Hand|Monk|XUA2023PlayersHandbookP8|Hand|XUA2023PlayersHandbookP8|3",
 				"Wholeness of Body|Monk|XUA2023PlayersHandbookP8|Hand|XUA2023PlayersHandbookP8|6",

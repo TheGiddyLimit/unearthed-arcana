@@ -37,6 +37,7 @@
 			"name": "Psion",
 			"source": "XUA2025Psion",
 			"page": 1,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Psion|XUA2025PsionUpdate"
 			],
@@ -819,6 +820,7 @@
 			"className": "Psion",
 			"classSource": "XUA2025Psion",
 			"page": 7,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Metamorph|Psion|XUA2025PsionUpdate|XUA2025PsionUpdate"
 			],
@@ -935,6 +937,7 @@
 			"className": "Psion",
 			"classSource": "XUA2025Psion",
 			"page": 8,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Psykinetic|Psion|XUA2025PsionUpdate|XUA2025PsionUpdate"
 			],
@@ -990,6 +993,7 @@
 			"className": "Psion",
 			"classSource": "XUA2025Psion",
 			"page": 9,
+			"isReprinted": true,
 			"reprintedAs": [
 				"Telepath|Psion|XUA2025PsionUpdate|XUA2025PsionUpdate"
 			],

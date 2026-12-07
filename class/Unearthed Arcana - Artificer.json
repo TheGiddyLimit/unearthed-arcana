@@ -449,6 +449,7 @@
 			"className": "Artificer",
 			"classSource": "UAArtificer",
 			"page": 5,
+			"isReprinted": true,
 			"optionalfeatureProgression": [
 				{
 					"name": "Alchemical Formula",

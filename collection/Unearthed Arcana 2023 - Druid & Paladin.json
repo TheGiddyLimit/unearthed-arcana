@@ -37,6 +37,7 @@
 			"name": "Druid",
 			"source": "XUA2023DruidAndPaladin",
 			"page": 3,
+			"isReprinted": true,
 			"classGroup": [
 				"priest"
 			],
@@ -551,6 +552,7 @@
 			"name": "Paladin",
 			"source": "XUA2023DruidAndPaladin",
 			"page": 9,
+			"isReprinted": true,
 			"classGroup": [
 				"priest"
 			],
@@ -976,6 +978,7 @@
 			"className": "Druid",
 			"classSource": "XUA2023DruidAndPaladin",
 			"page": 8,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Circle of the Moon|Druid|XUA2023DruidAndPaladin|Moon|XUA2023DruidAndPaladin|3",
 				"Elemental Wild Shape|Druid|XUA2023DruidAndPaladin|Moon|XUA2023DruidAndPaladin|6",
@@ -990,6 +993,7 @@
 			"className": "Paladin",
 			"classSource": "XUA2023DruidAndPaladin",
 			"page": 13,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Oath of Devotion|Paladin|XUA2023DruidAndPaladin|Devotion|XUA2023DruidAndPaladin|3",
 				"Sacred Weapon|Paladin|XUA2023DruidAndPaladin|Devotion|XUA2023DruidAndPaladin|3",

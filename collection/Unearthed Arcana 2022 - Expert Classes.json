@@ -31,6 +31,7 @@
 			"name": "Bard",
 			"source": "XUA2022ExpertClasses",
 			"page": 3,
+			"isReprinted": true,
 			"classGroup": [
 				"expert"
 			],
@@ -699,6 +700,7 @@
 			"name": "Ranger",
 			"source": "XUA2022ExpertClasses",
 			"page": 8,
+			"isReprinted": true,
 			"classGroup": [
 				"expert"
 			],
@@ -1096,6 +1098,7 @@
 			"name": "Rogue",
 			"source": "XUA2022ExpertClasses",
 			"page": 12,
+			"isReprinted": true,
 			"classGroup": [
 				"expert"
 			],
@@ -1546,6 +1549,7 @@
 			"className": "Bard",
 			"classSource": "XUA2022ExpertClasses",
 			"page": 7,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"College of Lore|Bard|XUA2022ExpertClasses|Lore|XUA2022ExpertClasses|3",
 				"Cunning Inspiration|Bard|XUA2022ExpertClasses|Lore|XUA2022ExpertClasses|6",
@@ -1560,6 +1564,7 @@
 			"className": "Ranger",
 			"classSource": "XUA2022ExpertClasses",
 			"page": 11,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Hunter|Ranger|XUA2022ExpertClasses|Hunter|XUA2022ExpertClasses|3",
 				"Hunter's Lore|Ranger|XUA2022ExpertClasses|Hunter|XUA2022ExpertClasses|6",
@@ -1574,6 +1579,7 @@
 			"className": "Rogue",
 			"classSource": "XUA2022ExpertClasses",
 			"page": 15,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Thief|Rogue|XUA2022ExpertClasses|Thief|XUA2022ExpertClasses|3",
 				"Supreme Sneak|Rogue|XUA2022ExpertClasses|Thief|XUA2022ExpertClasses|6",

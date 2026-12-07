@@ -31,6 +31,7 @@
 			"name": "Cleric",
 			"source": "XUA2022ClericAndRevisedSpecies",
 			"page": 3,
+			"isReprinted": true,
 			"classGroup": [
 				"priest"
 			],
@@ -485,6 +486,7 @@
 			"className": "Cleric",
 			"classSource": "XUA2022ClericAndRevisedSpecies",
 			"page": 7,
+			"isReprinted": true,
 			"subclassFeatures": [
 				"Life Domain|Cleric|XUA2022ClericAndRevisedSpecies|Life|XUA2022ClericAndRevisedSpecies|3",
 				"Preserve Life|Cleric|XUA2022ClericAndRevisedSpecies|Life|XUA2022ClericAndRevisedSpecies|6",

@@ -697,6 +697,7 @@
 			"className": "Artificer (Revisited)",
 			"classSource": "UAArtificerRevisited",
 			"page": 6,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -776,6 +777,7 @@
 			"className": "Artificer (Revisited)",
 			"classSource": "UAArtificerRevisited",
 			"page": 9,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -815,6 +817,7 @@
 			"className": "Artificer (Revisited)",
 			"classSource": "UAArtificerRevisited",
 			"page": 11,
+			"isReprinted": true,
 			"additionalSpells": [
 				{
 					"prepared": {

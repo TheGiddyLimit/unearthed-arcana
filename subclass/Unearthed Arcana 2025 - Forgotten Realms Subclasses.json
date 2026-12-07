@@ -31,6 +31,7 @@
 			"className": "Wizard",
 			"classSource": "XPHB",
 			"page": 8,
+			"isReprinted": true,
 			"edition": "one",
 			"subclassFeatures": [
 				"Bladesinger|Wizard|XPHB|Bladesinger|XUA2025ForgottenRealmsSubclasses|3|XUA2025ForgottenRealmsSubclasses",
@@ -47,6 +48,7 @@
 			"className": "Bard",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
@@ -86,6 +88,7 @@
 			"className": "Cleric",
 			"classSource": "XPHB",
 			"page": 2,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
@@ -147,6 +150,7 @@
 			"className": "Paladin",
 			"classSource": "XPHB",
 			"page": 4,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
@@ -203,6 +207,7 @@
 			"className": "Fighter",
 			"classSource": "XPHB",
 			"page": 3,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
@@ -235,6 +240,7 @@
 			"className": "Rogue",
 			"classSource": "XPHB",
 			"page": 6,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
@@ -275,6 +281,7 @@
 			"className": "Sorcerer",
 			"classSource": "XPHB",
 			"page": 7,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
@@ -331,6 +338,7 @@
 			"className": "Ranger",
 			"classSource": "XPHB",
 			"page": 5,
+			"isReprinted": true,
 			"edition": "one",
 			"additionalSpells": [
 				{
