@@ -20,8 +20,8 @@
 		"edition": "one",
 		"status": "ready",
 		"dateAdded": 1789065597,
-		"dateLastModified": 1789127852,
-		"_dateLastModifiedHash": "a9753acc82"
+		"dateLastModified": 1796932807,
+		"_dateLastModifiedHash": "70fbc0369c"
 	},
 	"subclass": [
 		{
@@ -31,6 +31,10 @@
 			"className": "Druid",
 			"classSource": "XPHB",
 			"page": 2,
+			"isReprinted": true,
+			"reprintedAs": [
+				"Spores|Druid|XPHB|XUA2026UnderdarkOptions3"
+			],
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -136,6 +140,10 @@
 			"className": "Cleric",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
+			"reprintedAs": [
+				"Freedom|Cleric|XPHB|XUA2026UnderdarkOptions3"
+			],
 			"additionalSpells": [
 				{
 					"prepared": {
