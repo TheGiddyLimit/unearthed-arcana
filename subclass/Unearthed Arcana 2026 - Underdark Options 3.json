@@ -20,7 +20,8 @@
 		"edition": "one",
 		"status": "ready",
 		"dateAdded": 1796928050,
-		"dateLastModified": 1796928050
+		"dateLastModified": 1796928050,
+		"_dateLastModifiedHash": "e5287a6470"
 	},
 	"_test": {
 		"references": [
