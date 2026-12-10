@@ -1,0 +1,1529 @@
+{
+	"$schema": "https://raw.githack.com/TheGiddyLimit/5etools-utils/master/schema/ua/homebrew.json",
+	"_meta": {
+		"sources": [
+			{
+				"json": "XUA2026UnderdarkOptions3",
+				"abbreviation": "XUA26UO3",
+				"full": "Unearthed Arcana 2026: Underdark Options 3",
+				"url": "https://media.dndbeyond.com/compendium-images/ua/underdark-options-update/jRBNkMRTDgp6Ne3q/UA2026-UnderdarkOptions03.pdf",
+				"version": "3",
+				"dateReleased": "2026-12-10",
+				"authors": [
+					"Wizards of the Coast"
+				],
+				"convertedBy": [
+					"Lyra [he/him]"
+				]
+			}
+		],
+		"edition": "one",
+		"status": "ready",
+		"dateAdded": 1796928050,
+		"dateLastModified": 1796928050,
+		"_dateLastModifiedHash": "e5287a6470"
+	},
+	"_test": {
+		"references": [
+			"XUA2026UnderdarkOptions",
+			"XUA2026UnderdarkOptions2"
+		]
+	},
+	"subclass": [
+		{
+			"name": "Circle of Spores",
+			"shortName": "Spores",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Druid",
+			"classSource": "XPHB",
+			"page": 3,
+			"additionalSpells": [
+				{
+					"prepared": {
+						"3": [
+							"Blindness/Deafness|XPHB",
+							"Charm Person|XPHB",
+							"Chill Touch|XPHB",
+							"Gentle Repose|XPHB"
+						],
+						"5": [
+							"Animate Dead|XPHB",
+							"Gaseous Form|XPHB"
+						],
+						"7": [
+							"Blight|XPHB",
+							"Confusion|XPHB"
+						],
+						"9": [
+							"Cloudkill|XPHB",
+							"Contagion|XPHB"
+						]
+					}
+				}
+			],
+			"subclassSpells": [
+				"Blindness/Deafness|XPHB",
+				"Charm Person|XPHB",
+				"Chill Touch|XPHB",
+				"Gentle Repose|XPHB",
+				"Animate Dead|XPHB",
+				"Gaseous Form|XPHB",
+				"Blight|XPHB",
+				"Confusion|XPHB",
+				"Cloudkill|XPHB",
+				"Contagion|XPHB"
+			],
+			"subclassFeatures": [
+				"Circle of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3",
+				"Fungal Infestation|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3",
+				"Improved Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|10|XUA2026UnderdarkOptions3",
+				"Fungal Body|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|14|XUA2026UnderdarkOptions3"
+			],
+			"hasFluff": true
+		},
+		{
+			"name": "Freedom Domain",
+			"shortName": "Freedom",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"page": 2,
+			"additionalSpells": [
+				{
+					"prepared": {
+						"3": [
+							"Feather Fall|XPHB",
+							"Jump|XPHB",
+							"Knock|XPHB",
+							"Misty Step|XPHB"
+						],
+						"5": [
+							"Fly|XPHB",
+							"Gaseous Form|XPHB"
+						],
+						"7": [
+							"Dimension Door|XPHB",
+							"Freedom of Movement|XPHB"
+						],
+						"9": [
+							"Greater Restoration|XPHB",
+							"Passwall|XPHB"
+						]
+					},
+					"innate": {
+						"17": {
+							"daily": {
+								"1e": [
+									"Freedom of Movement|XPHB"
+								]
+							}
+						}
+					}
+				}
+			],
+			"subclassSpells": [
+				"Feather Fall|XPHB",
+				"Jump|XPHB",
+				"Knock|XPHB",
+				"Misty Step|XPHB",
+				"Fly|XPHB",
+				"Gaseous Form|XPHB",
+				"Dimension Door|XPHB",
+				"Freedom of Movement|XPHB",
+				"Greater Restoration|XPHB",
+				"Passwall|XPHB"
+			],
+			"subclassFeatures": [
+				"Freedom Domain|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3",
+				"Unstoppable|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3",
+				"Word of Freedom|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|17|XUA2026UnderdarkOptions3"
+			],
+			"hasFluff": true
+		},
+		{
+			"name": "Imaskarcanist",
+			"shortName": "Imaskarcanist",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"page": 3,
+			"additionalSpells": [
+				{
+					"prepared": {
+						"10": {
+							"daily": {
+								"1": [
+									"glyph of warding|XPHB#5"
+								]
+							}
+						}
+					}
+				}
+			],
+			"subclassSpells": [
+				"glyph of warding|XPHB"
+			],
+			"subclassFeatures": [
+				"Imaskarcanist|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3",
+				"Explosive Irradiance|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3",
+				"Secrets of Deep Imaskar|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|10|XUA2026UnderdarkOptions3",
+				"Doom of Irradiance|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|14|XUA2026UnderdarkOptions3"
+			],
+			"hasFluff": true
+		},
+		{
+			"name": "Path of Irradiance",
+			"shortName": "Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"page": 1,
+			"subclassFeatures": [
+				"Path of Irradiance|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3",
+				"Piercing Irradiance|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3",
+				"Infectious Irradiance|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|10|XUA2026UnderdarkOptions3",
+				"Consuming Rage|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|14|XUA2026UnderdarkOptions3"
+			],
+			"hasFluff": true
+		}
+	],
+	"subclassFluff": [
+		{
+			"name": "Circle of Spores",
+			"shortName": "Spores",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Druid",
+			"classSource": "XPHB",
+			"entries": [
+				"{@i Steward the Cycle of Life, Death, and Decay}",
+				{
+					"type": "inset",
+					"name": "Design Notes: Circle of Spores Updates",
+					"page": 3,
+					"entries": [
+						"Here are the main updates in this subclass since its appearance in {@book Underdark Options 2|XUA2026UnderdarkOptions2}:",
+						{
+							"type": "list",
+							"page": 3,
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Level 3",
+									"entries": [
+										"{@subclassFeature Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} grants {@variantrule telepathy|XPHB} as well as an extended range for spells with a range of Touch. It now deals damage only when {@subclassFeature Symbiotic Entity|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} is active."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 6",
+									"entries": [
+										"Instead of raising the dead, {@subclassFeature Fungal Infestation|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3} now repurposes corpses for other effects on the battlefield."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 10",
+									"entries": [
+										"At level 10, your {@subclassFeature Improved Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|10|XUA2026UnderdarkOptions3|Halo of Spores} increases in size."
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Freedom Domain",
+			"shortName": "Freedom",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"entries": [
+				"{@i Spread Liberty and Break Chains}",
+				{
+					"type": "inset",
+					"name": "Design Notes: Freedom Domain Updates",
+					"page": 2,
+					"entries": [
+						"Here are the main updates in this subclass since its appearance in {@book Underdark Options 2|XUA2026UnderdarkOptions2}:",
+						{
+							"type": "list",
+							"page": 2,
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Level 3",
+									"entries": [
+										"{@spell Feather Fall|XPHB} and {@spell Greater Restoration|XPHB} have been added to the {@table Freedom Domain Spells|XUA2026UnderdarkOptions3|list of Freedom Domain spells}, and {@subclassFeature Invoke Liberty|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} can now end the {@condition Stunned|XPHB} condition."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 6",
+									"entries": [
+										"{@subclassFeature Unstoppable|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3} has been redesigned and now allows the {@class Cleric|XPHB} to take a {@variantrule Bonus Action|XPHB} to cast a cantrip and move up to their {@variantrule Speed|XPHB} without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 17",
+									"entries": [
+										"{@subclassFeature Word of Freedom|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|17|XUA2026UnderdarkOptions3} is a new level 17 feature."
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Imaskarcanist",
+			"shortName": "Imaskarcanist",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"entries": [
+				"{@i Master the Toxic Power of Irradiance}",
+				{
+					"type": "inset",
+					"name": "Design Notes: Circle of Spores Updates",
+					"page": 5,
+					"entries": [
+						"Here are the main updates in this subclass since its appearance in {@book Underdark Options 1|XUA2026UnderdarkOptions}:",
+						{
+							"type": "list",
+							"page": 5,
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Unlight Is Now Irradiance",
+									"entries": [
+										"The name of the corrupting light wielded by the Imaskari is now Irradiance. Class features have been renamed accordingly."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 3",
+									"entries": [
+										"{@subclassFeature Irradiance Adept|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} has been expanded to include Poison damage. {@subclassFeature Irradiance Invigoration|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} now provides a damage bonus and doesn't require the {@class Wizard|XPHB} to expend {@variantrule Hit Point Dice|XPHB|Hit Dice}."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 6",
+									"entries": [
+										"{@subclassFeature Explosive Irradiance|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3} is a new feature that allows the {@class Wizard|XPHB} to detonate enemies reduced to 0 {@variantrule Hit Points|XPHB}."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 17",
+									"entries": [
+										"{@subclassFeature Doom of Irradiance|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|14|XUA2026UnderdarkOptions3} has been redesigned to inflict only negative effects, last longer, and be expended only when the target fails the saving throw."
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Path of Irradiance",
+			"shortName": "Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"entries": [
+				"{@i Unleash Your Inner Light as Blazing Fury}",
+				{
+					"type": "inset",
+					"name": "Design Notes: Path of Irradiance Updates",
+					"page": 1,
+					"entries": [
+						"Here are the main updates in this subclass since its appearance in {@book Underdark Options 1|XUA2026UnderdarkOptions} (where it was called the {@class Barbarian|XPHB|Path of Unlight|Unlight|XUA2026UnderdarkOptions}):",
+						{
+							"type": "list",
+							"page": 1,
+							"style": "list-hang-notitle",
+							"items": [
+								{
+									"type": "item",
+									"name": "Unlight Is Now Irradiance",
+									"entries": [
+										"The name of the corrupting light wielded by the Imaskari is now Irradiance. Class features have been renamed accordingly."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 3",
+									"entries": [
+										"{@subclassFeature Radiant Rage|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} now grants {@variantrule Advantage|XPHB} on attack rolls against creatures the {@class Barbarian|XPHB} hits with {@classFeature Reckless Attack|Barbarian|XPHB|2|XPHB}."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 6",
+									"entries": [
+										"{@subclassFeature Piercing Irradiance|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|6|XUA2026UnderdarkOptions3} is a new feature that allows the {@class Barbarian|XPHB} to deal Radiant damage to nearby creatures."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 10",
+									"entries": [
+										"{@subclassFeature Infectious Irradiance|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|10|XUA2026UnderdarkOptions3} now allows the {@class Barbarian|XPHB} to infect and weaken enemies."
+									]
+								},
+								{
+									"type": "item",
+									"name": "Level 14",
+									"entries": [
+										"{@subclassFeature Consuming Rage|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|14|XUA2026UnderdarkOptions3} is a new feature that allows the {@class Barbarian|XPHB} to trade their own life force (in the form of {@variantrule Hit Point Dice|XPHB|Hit Dice}) for increased damage."
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"subclassFeature": [
+		{
+			"name": "Path of Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 1,
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"subclassShortName": "Irradiance",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 1,
+			"entries": [
+				"Barbarians on this path wield magical, toxic light known as Irradiance. Irradiance corrupts everything it touches and represents an existential threat to the peoples of the Underdark. Barbarians on the Path of Irradiance embrace this power, using it to burn and blind their enemies even as it corrupts from within.",
+				"Most barbarians on this path were first exposed to Irradiance in the Underdark. The Deep Imaskari imbue their chosen warriors with Irradiance, but some of these champions have fled to pursue lives of their own. Irradiance is contagious, however, and spreads in unpredictable ways. It can infect people only briefly exposed to it and manifest in people who have never visited the Underdark.",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Irradiance Manifestation|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Radiant Rage|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				}
+			]
+		},
+		{
+			"name": "Irradiance Manifestation",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 1,
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"subclassShortName": "Irradiance",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Barbarians on the Path of Irradiance burn with the radiant energy of Irradiance when they rage, but this energy can take many forms. You can roll on or choose a result from the {@table Irradiance Manifestation|XUA2026UnderdarkOptions3} table to inspire the form your {@subclassFeature Radiant Rage|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} takes.",
+				{
+					"type": "statblock",
+					"tag": "table",
+					"name": "Irradiance Manifestation",
+					"source": "XUA2026UnderdarkOptions3",
+					"page": 2,
+					"slotSize": "200"
+				}
+			]
+		},
+		{
+			"name": "Radiant Rage",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 2,
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"subclassShortName": "Irradiance",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"While your {@classFeature Rage|Barbarian|XPHB|1|XPHB} is active, you have Resistance to Radiant damage and shed {@variantrule Bright Light|XPHB} in a 20-foot radius.",
+				"In addition, creatures you hit using {@classFeature Reckless Attack|Barbarian|XPHB|2|XPHB} while your {@classFeature Rage|Barbarian|XPHB|1|XPHB} is active shed {@variantrule Bright Light|XPHB} in a 10-foot radius until the end of your next turn. While shining in this way, a creature can't benefit from the {@condition Invisible|XPHB} condition, and attack rolls against the creature have {@variantrule Advantage|XPHB} if the attacker can see it."
+			]
+		},
+		{
+			"name": "Piercing Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 2,
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"subclassShortName": "Irradiance",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"Enemies in the area of the light you shed while your {@subclassFeature Radiant Rage|Barbarian|XPHB|Irradiance|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} is active can't benefit from the {@condition Invisible|XPHB} condition. In addition, magical darkness\u2014such as that created by the {@spell Darkness|XPHB} spell\u2014in the area of this light is dispelled."
+			]
+		},
+		{
+			"name": "Infectious Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 2,
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"subclassShortName": "Irradiance",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 10,
+			"header": 2,
+			"entries": [
+				"Damage you deal with {@classFeature Brutal Strike|Barbarian|XPHB|9|XPHB} can be Radiant or the usual type (your choice). The following effect is now among your {@classFeature Brutal Strike|Barbarian|XPHB|9|XPHB} options.",
+				{
+					"type": "list",
+					"page": 2,
+					"style": "list-hang-subtrait",
+					"items": [
+						{
+							"type": "item",
+							"name": "Toxic Blow",
+							"entries": [
+								"You infect the target with toxic Irradiance. The target has {@variantrule Disadvantage|XPHB} on attack rolls before the end of its next turn."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Consuming Rage",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 2,
+			"className": "Barbarian",
+			"classSource": "XPHB",
+			"subclassShortName": "Irradiance",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 14,
+			"header": 2,
+			"entries": [
+				"Once per turn while your {@classFeature Rage|Barbarian|XPHB|1|XPHB} is active, you can deal extra damage to a target you hit with a Strength-based attack. Expend a number of {@variantrule Hit Point Dice|XPHB|Hit Dice} up to your Rage Damage bonus and roll them. The target takes Radiant damage equal to the total number rolled.",
+				"In addition, the aura of your Irradiance expands. While your {@classFeature Rage|Barbarian|XPHB|1|XPHB} is active, you shed {@variantrule Bright Light|XPHB} in a 30-foot radius."
+			]
+		},
+		{
+			"name": "Freedom Domain",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 2,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 1,
+			"entries": [
+				"The Freedom Domain provides magic of liberation, movement, and free thought. Clerics use this magic to inspire hope among the oppressed, to help prisoners break free from their cages, and to lead revolutions in which laborers throw off the chains of oppressive rule.",
+				"Gods of freedom epitomize free will, choice, and rebellion against tyrannical regimes or stifling traditions. These deities protect everyone's right to determine their own destiny. In the Underdark, {@deity Eilistraee|Faerûnian|FRHoF} and {@deity Sehanine Moonbow|Elven|SCAG} both stand for freedom. Surface dwellers devoted to the cause of freedom might worship {@deity Ilmater|Faerûnian|FRHoF} or {@deity Mielikki|Faerûnian|FRHoF|Meilikki} instead.",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "The Meaning of Freedom|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Freedom Domain Spells|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Invoke Liberty|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Unencumbered Grace|Cleric|XPHB|Freedom|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				}
+			]
+		},
+		{
+			"name": "Freedom Domain Spells",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Your connection to this divine domain ensures you always have certain spells ready. When you reach a Cleric level specified in the {@table Freedom Domain Spells|XUA2026UnderdarkOptions3} table, you thereafter always have the listed spells prepared.",
+				{
+					"type": "statblock",
+					"tag": "table",
+					"name": "Freedom Domain Spells",
+					"source": "XUA2026UnderdarkOptions3",
+					"page": 1,
+					"slotSize": "200"
+				}
+			]
+		},
+		{
+			"name": "Invoke Liberty",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"As a {@action Magic|XPHB} Action, you present your {@item Holy Symbol|XPHB} and expend a use of your {@classFeature Channel Divinity|Cleric|XPHB|2}. Each allied creature within a 30-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you can end one of the following conditions on itself (its choice): {@condition Charmed|XPHB}, {@condition Frightened|XPHB}, {@condition Grappled|XPHB}, or {@condition Restrained|XPHB}. The creature can then use its {@variantrule Reaction|XPHB} to move up to its {@variantrule Speed|XPHB} without provoking {@action Opportunity Attack|XPHB|Opportunity Attacks}.",
+				"When you reach {@class Cleric|XPHB} level 9, the list of conditions your allies can choose to end expands to include {@condition Paralyzed|XPHB}, {@condition Petrified|XPHB}, and {@condition Stunned|XPHB}."
+			]
+		},
+		{
+			"name": "The Meaning of Freedom",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 2,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"\"Freedom\" means different things to different people. You can roll on or choose a result from the {@table Foremost Freedom|XUA2026UnderdarkOptions2} table to inspire your character's stance toward freedom.",
+				{
+					"type": "statblock",
+					"tag": "table",
+					"name": "Foremost Freedom",
+					"source": "XUA2026UnderdarkOptions2",
+					"page": 2,
+					"slotSize": "200"
+				}
+			]
+		},
+		{
+			"name": "Unencumbered Grace",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"While you aren't wearing armor, your base {@variantrule Armor Class|XPHB} equals 10 plus your Dexterity and Wisdom modifiers. You can use a {@item Shield|XPHB} and still gain this benefit.",
+				"In addition, you gain {@variantrule Proficiency|XPHB} in {@skill Acrobatics|XPHB}. If you already have {@variantrule proficiency|XPHB} in {@skill Acrobatics|XPHB}, you gain {@variantrule Expertise|XPHB} in it instead."
+			]
+		},
+		{
+			"name": "Unstoppable",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"You can call upon divine powers of freedom to escape enemies and work magic. When you do, you can take a {@variantrule Bonus Action|XPHB} to cast a cantrip and move up to your {@variantrule Speed|XPHB}; this movement doesn't provoke {@action Opportunity Attack|XPHB|Opportunity Attacks}.",
+				"Once you use this ability, you can't do so again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}.",
+				"In addition, you gain {@variantrule proficiency|XPHB} in Dexterity saving throws. If you already have this proficiency, you instead gain proficiency with one saving throw in which you lack it."
+			]
+		},
+		{
+			"name": "Word of Freedom",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 17,
+			"header": 2,
+			"entries": [
+				"You can take a {@action Magic|XPHB} Action to utter a holy word of freedom. When you do, you cast {@spell Freedom of Movement|XPHB} without expending a spell slot. The spell targets all allies within 30 feet of you. Targets' {@variantrule Speed|XPHB} also increases by 30 feet for the duration of the spell.",
+				"Once you use this ability, you can't do so again until you finish a {@variantrule Long Rest|XPHB}."
+			]
+		},
+		{
+			"name": "Circle of Spores",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 1,
+			"entries": [
+				"Druids of the Circle of Spores find beauty in decay. They revere the ability of mold and other fungi to grow from and transform lifeless material. These Druids believe that life and death are parts of a grand cycle, where each stage feeds into the next.",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Fungal Symbiosis|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Circle Spells|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Symbiotic Entity|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				}
+			]
+		},
+		{
+			"name": "Circle Spells",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 4,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"When you reach a Druid level specified in the {@table Circle of Spores Spells|XUA2026UnderdarkOptions3} table, you thereafter always have the listed spells prepared.",
+				{
+					"type": "statblock",
+					"tag": "table",
+					"name": "Circle of Spores Spells",
+					"source": "XUA2026UnderdarkOptions3",
+					"page": 4,
+					"slotSize": "200"
+				}
+			]
+		},
+		{
+			"name": "Fungal Symbiosis",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Druids of this circle develop a symbiotic relationship with a special type of fungal spore. In exchange for the spores' propagation, they protect the druid and empower their magic. You can roll on or choose a result from the {@table Spore Druid Origins|XUA2026UnderdarkOptions3} table to inspire your first encounter with your spores.",
+				{
+					"type": "statblock",
+					"tag": "table",
+					"name": "Spore Druid Origins",
+					"source": "XUA2026UnderdarkOptions3",
+					"page": 3,
+					"slotSize": "200"
+				}
+			]
+		},
+		{
+			"name": "Halo of Spores",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 4,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Invisible spores fill a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from you, granting you the following benefits.",
+				{
+					"type": "list",
+					"page": 4,
+					"style": "list-hang-subtrait",
+					"items": [
+						{
+							"type": "item",
+							"name": "Mycelial Grasp",
+							"entries": [
+								"Your spores extend your magic's reach. When you cast a spell with a range of Touch, your range instead equals your Halo of Spores range."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Rapport Spores",
+							"entries": [
+								"You have {@variantrule telepathy|XPHB} with a range equal to your Halo of Spores range. If you already have {@variantrule telepathy|XPHB}, its range increases by 10 feet."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Symbiotic Entity",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 4,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"As a {@variantrule Bonus Action|XPHB}, you can expend a use of your {@classFeature Wild Shape|Druid|XPHB|2} feature to awaken your spores, rather than for shape-shifting. When you do so, you gain a number of {@variantrule Temporary Hit Points|XPHB} equal to four times your {@class Druid|XPHB} level. This awakening lasts for 10 minutes. It ends early if you dismiss it (no action required), have the {@condition Incapacitated|XPHB} condition, or use this feature again. While your spores are awakened, you gain the following benefits.",
+				{
+					"type": "list",
+					"page": 4,
+					"style": "list-hang-subtrait",
+					"items": [
+						{
+							"type": "item",
+							"name": "Deadly Halo",
+							"entries": [
+								"When a creature you can see moves into the {@variantrule Emanation [Area of Effect]|XPHB|Emanation} created by your {@subclassFeature Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} or starts its turn there, you can take a {@variantrule Reaction|XPHB} to infect the creature with your spores. The target makes a Constitution saving throw against {@dcYourSpellSave}. On a failed save, the target takes {@damage 2d4} Necrotic damage.",
+								"The Necrotic damage increases to {@damage 2d6} at level 6, {@damage 2d8} at level 10, and {@damage 2d10} at level 14."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Accelerated Decay",
+							"entries": [
+								"Once per turn, you can deal an extra {@damage 1d6} Necrotic damage to a target you hit with a melee attack roll using a spell, a weapon, or an {@variantrule Unarmed Strike|XPHB}."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Fungal Infestation",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 4,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"If a Small or Medium creature that isn't a Construct dies within 30 feet of you, you can immediately repurpose its corpse with your spores (no action required). Choose one of the following options.",
+				"You can use this feature a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses of it when you finish a {@variantrule Long Rest|XPHB}.",
+				{
+					"type": "list",
+					"page": 4,
+					"style": "list-hang-subtrait",
+					"items": [
+						{
+							"type": "item",
+							"name": "Grasping Mycelia",
+							"entries": [
+								"Mycelia sprout from the corpse and lash out at enemies. Each creature of your choice within 15 feet of the corpse makes a Strength saving throw against {@dcYourSpellSave}. On a failed save, a creature takes {@damage 1d6} Necrotic damage and is pulled up to 5 feet toward the corpse. This damage increases to {@damage 1d10} at level 14."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Network Extension",
+							"entries": [
+								"You cause a second {@subclassFeature Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} to surround the corpse in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} for 1 minute. You can activate any {@subclassFeature Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} or {@subclassFeature Symbiotic Entity|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} ability in the corpse's {@variantrule Emanation [Area of Effect]|XPHB|Emanation} as though it were your own."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Rapid Decomposition",
+							"entries": [
+								"Your spores rapidly decompose the corpse, destroying it and restoring {@variantrule Hit Points|XPHB} to you or another creature you can see within 30 feet of the corpse. The number of {@variantrule Hit Points|XPHB} is equal to 4 times your {@class Druid|XPHB} level."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Improved Halo of Spores",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 4,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 10,
+			"header": 2,
+			"entries": [
+				"Your {@subclassFeature Halo of Spores|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} is now a 20-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation}. Additionally, when you awaken your {@subclassFeature Symbiotic Entity|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3}, you gain the following benefit.",
+				{
+					"type": "list",
+					"page": 4,
+					"style": "list-hang-subtrait",
+					"items": [
+						{
+							"type": "item",
+							"name": "Obfuscating Spores",
+							"entries": [
+								"A creature that takes damage from the Deadly Halo benefit of your {@subclassFeature Symbiotic Entity|Druid|XPHB|Spores|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3} also has the {@condition Blinded|XPHB} condition until the end of its next turn."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Fungal Body",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 4,
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 14,
+			"header": 2,
+			"entries": [
+				"You have {@variantrule Immunity|XPHB} to the {@condition Blinded|XPHB}, {@condition Deafened|XPHB}, {@condition Frightened|XPHB}, and {@condition Poisoned|XPHB} conditions. Any {@variantrule Critical Hit|XPHB} against you counts as a normal hit instead, unless you have the {@condition Incapacitated|XPHB} condition.",
+				"Additionally, if you have the {@condition Unconscious|XPHB} condition, your spores take over your body's motor functions to steer you to safety. The {@condition Unconscious|XPHB} condition doesn't reduce your {@variantrule Speed|XPHB} to 0. On your turn, your spores direct your movement, moving you away from enemies by the safest route."
+			]
+		},
+		{
+			"name": "Imaskarcanist",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 5,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 1,
+			"entries": [
+				"Imaskarcanists study the ancient secrets of Deep Imaskar, a once-human society living in the deepest depths of the Underdark. Through these eldritch arts\u2014taught by sentient Artifacts collectively called the Imaskarcana\u2014the Deep Imaskari have mastered the power of Irradiance, a magical, toxic light that is both infectious and all-consuming.",
+				"Under the leadership of a new general, the Deep Imaskari have gone to war against their aboleth neighbors, driving mind flayers, kuo-toa, and other Underdark inhabitants upwards and sowing chaos. Some Imaskarcanists serve Deep Imaskar in this war, but others travel the Underdark and the world above, continuing their studies and questing for lost or hidden artifacts.",
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Learning the Secrets of Irradiance|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Irradiance Adept|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				},
+				{
+					"type": "refSubclassFeature",
+					"subclassFeature": "Irradiance Invigoration|Wizard|XPHB|Imaskarcanist|XUA2026UnderdarkOptions3|3|XUA2026UnderdarkOptions3"
+				}
+			]
+		},
+		{
+			"name": "Irradiance Adept",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 5,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"You know how to weave Irradiance into your damaging spells. When you cast a spell that deals Acid, Cold, Fire, Lightning, Poison, or Thunder damage, you can change that damage type to Radiant.",
+				"In addition, {@variantrule Dim Light|XPHB} created by spells you cast is {@variantrule Bright Light|XPHB} instead."
+			]
+		},
+		{
+			"name": "Irradiance Invigoration",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 5,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"You can imbue creatures with Irradiance, making them stronger and fiercer. As a {@variantrule Bonus action|XPHB}, choose a willing creature you can see within 30 feet of you. The target gains {@variantrule Temporary Hit Points|XPHB} equal to {@dice 3d6} plus your Intelligence modifier. For as long as it has {@variantrule Temporary Hit Points|XPHB}, it sheds {@variantrule Bright Light|XPHB} in a 10-foot radius, and once per turn when it hits with a Strength-based attack, it deals extra Radiant damage equal to your Intelligence modifier.",
+				"You can use this feature a number of times equal to your {@table Proficiency Bonus|XPHB}. You regain all expended uses when you finish a {@variantrule Long Rest|XPHB}."
+			]
+		},
+		{
+			"name": "Learning the Secrets of Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 5,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 3,
+			"header": 2,
+			"entries": [
+				"Irradiance is a rare form of magic known to very few. You can roll on or choose a result from the {@table Secrets of Irradiance|XUA2026UnderdarkOptions3} table to inspire how your character learned about this secret magic.",
+				{
+					"type": "statblock",
+					"tag": "table",
+					"name": "Secrets of Irradiance",
+					"source": "XUA2026UnderdarkOptions3",
+					"page": 5,
+					"slotSize": "200"
+				}
+			]
+		},
+		{
+			"name": "Explosive Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 5,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 6,
+			"header": 2,
+			"entries": [
+				"When a creature that you can see within 60 feet of you is reduced to 0 {@variantrule Hit Points|XPHB}, you can take a {@variantrule Reaction|XPHB} to cause the creature to explode in a burst of Irradiance. Roll a number of {@dice d6|d6s} equal to half your {@class Wizard|XPHB} level. Creatures in a 10-foot {@variantrule Emanation [Area of Effect]|XPHB|Emanation} originating from the target must succeed on a Constitution saving throw against {@dcYourSpellSave} or take Radiant damage equal to the total rolled.",
+				"Once you use this ability, you can't do so again until you finish a {@variantrule Short Rest|XPHB|Short} or {@variantrule Long Rest|XPHB}."
+			]
+		},
+		{
+			"name": "Secrets of Deep Imaskar",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 6,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 10,
+			"header": 2,
+			"entries": [
+				"Your research into the secrets of the Imaskarcana grants you the following benefits.",
+				{
+					"type": "list",
+					"page": 6,
+					"style": "list-hang-subtrait",
+					"items": [
+						{
+							"type": "item",
+							"name": "Imaskar Seals",
+							"entries": [
+								"You always have the {@spell Glyph of Warding|XPHB} spell prepared and can cast it once without a spell slot. When you cast the spell in this way, you don't need Material components, and you cast the spell as if using the highest {@class Wizard|XPHB} spell slot you have. Any previous glyph you created in this way is broken, and its spell ends without being triggered. You regain the ability to cast {@spell Glyph of Warding|XPHB} in this way when you finish a {@variantrule Long Rest|XPHB}."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Imaskarcana Lore",
+							"entries": [
+								"You can attune yourself to a magic item as a {@action Magic|XPHB} action. Once you use this benefit, you can't do so again until you finish a {@variantrule Long Rest|XPHB}."
+							]
+						},
+						{
+							"type": "item",
+							"name": "Irradiance Mastery",
+							"entries": [
+								"Your spells ignore Resistance to Radiant damage, and you gain Resistance to Radiant damage."
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "Doom Of Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 6,
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 14,
+			"header": 2,
+			"entries": [
+				"You can curse your enemies with toxic Irradiance that burns them from the inside out.",
+				"When a creature takes Radiant damage from a spell you cast, you can take a {@variantrule Reaction|XPHB} to curse that creature with Irradiance. The creature makes a Constitution saving throw against {@dcYourSpellSave}. On a successful save, your use of this ability isn't expended. On a failure, the creature is cursed. Until the curse ends, the target suffers the following effects:",
+				{
+					"type": "list",
+					"page": 6,
+					"items": [
+						"The creature has the {@condition Poisoned|XPHB} condition.",
+						"Attack rolls against the target have {@variantrule Advantage|XPHB}.",
+						"The target emits {@variantrule Bright Light|XPHB} in a 20-foot radius and can't benefit from the {@condition Invisible|XPHB} condition.",
+						"At the start of each of the target's turns, it takes Radiant damage equal to your {@class Wizard|XPHB} level."
+					]
+				},
+				"The creature repeats the save at the end of each of its turns, ending the effect on a success.",
+				"Once you have cursed a creature using this feature, you can't do so again until you finish a {@variantrule Long Rest|XPHB} or expend a level 6+ spell slot (no action required)."
+			]
+		}
+	],
+	"foundrySubclassFeature": [
+		{
+			"name": "Unstoppable",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Cleric",
+			"classSource": "XPHB",
+			"subclassShortName": "Freedom",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 6,
+			"entryData": {
+				"savingThrowProficiencies": [
+					{
+						"dex": true
+					},
+					{
+						"choose": {
+							"from": [
+								"cha",
+								"con",
+								"int",
+								"str",
+								"wis"
+							]
+						}
+					}
+				]
+			}
+		},
+		{
+			"name": "Fungal Body",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Druid",
+			"classSource": "XPHB",
+			"subclassShortName": "Spores",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 14,
+			"entryData": {
+				"conditionImmune": [
+					"blinded",
+					"deafened",
+					"frightened",
+					"poisoned"
+				]
+			}
+		},
+		{
+			"name": "Secrets of Deep Imaskar",
+			"source": "XUA2026UnderdarkOptions3",
+			"className": "Wizard",
+			"classSource": "XPHB",
+			"subclassShortName": "Imaskarcanist",
+			"subclassSource": "XUA2026UnderdarkOptions3",
+			"level": 10,
+			"entryData": {
+				"resist": [
+					"radiant"
+				]
+			}
+		}
+	],
+	"table": [
+		{
+			"name": "Circle of Spores Spells",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"colLabels": [
+				"Druid Level",
+				"Prepared Spells"
+			],
+			"colStyles": [
+				"col-2 text-center",
+				"col-10"
+			],
+			"rows": [
+				[
+					"3",
+					"{@spell Blindness/Deafness|XPHB}, {@spell Charm Person|XPHB}, {@spell Chill Touch|XPHB}, {@spell Gentle Repose|XPHB}"
+				],
+				[
+					"5",
+					"{@spell Animate Dead|XPHB}, {@spell Gaseous Form|XPHB}"
+				],
+				[
+					"7",
+					"{@spell Blight|XPHB}, {@spell Confusion|XPHB}"
+				],
+				[
+					"9",
+					"{@spell Cloudkill|XPHB}, {@spell Contagion|XPHB}"
+				]
+			]
+		},
+		{
+			"name": "Freedom Domain Spells",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"colLabels": [
+				"Cleric Level",
+				"Prepared Spells"
+			],
+			"colStyles": [
+				"col-2 text-center",
+				"col-10"
+			],
+			"rows": [
+				[
+					"3",
+					"{@spell Feather Fall|XPHB}, {@spell Jump|XPHB}, {@spell Knock|XPHB}, {@spell Misty Step|XPHB}"
+				],
+				[
+					"5",
+					"{@spell Fly|XPHB}, {@spell Gaseous Form|XPHB}"
+				],
+				[
+					"7",
+					"{@spell Dimension Door|XPHB}, {@spell Freedom of Movement|XPHB}"
+				],
+				[
+					"9",
+					"{@spell Greater Restoration|XPHB}, {@spell Passwall|XPHB}"
+				]
+			]
+		},
+		{
+			"name": "Irradiance Manifestation",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 1,
+			"colLabels": [
+				"1d6",
+				"Your Irradiance Manifests As..."
+			],
+			"colStyles": [
+				"col-2 text-center",
+				"col-10"
+			],
+			"rows": [
+				[
+					"1",
+					"White light blazing from your eyes and mouth."
+				],
+				[
+					"2",
+					"Complex arcane symbols of light etched onto your body."
+				],
+				[
+					"3",
+					"A cyclone of bright light that whirls around you."
+				],
+				[
+					"4",
+					"Cracks in your flesh that reveal burning light within."
+				],
+				[
+					"5",
+					"A ghostly form made of light that hovers above you."
+				],
+				[
+					"6",
+					"Pale fire that dances on your weapon."
+				]
+			]
+		},
+		{
+			"name": "Secrets of Irradiance",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 5,
+			"colLabels": [
+				"1d6",
+				"You Learned About Irradiance When..."
+			],
+			"colStyles": [
+				"col-2 text-center",
+				"col-10"
+			],
+			"rows": [
+				[
+					"1",
+					"You were taught by a refugee from Deep Imaskar who brought this knowledge to the surface world."
+				],
+				[
+					"2",
+					"You heard whispers in your dreams in a language you inexplicably understood."
+				],
+				[
+					"3",
+					"You discovered written records left behind by a long-dead Imaskari wizard."
+				],
+				[
+					"4",
+					"You were apprenticed to a Deep Imaskari wizard in the depths of the Underdark, but you escaped."
+				],
+				[
+					"5",
+					"You heard rumors of this power from Underdark refugees and pieced its secrets together through laborious research."
+				],
+				[
+					"6",
+					"A mind flayer gave you notes salvaged from a Deep Imaskari whose brain it had eaten."
+				]
+			]
+		},
+		{
+			"name": "Spore Druid Origins",
+			"source": "XUA2026UnderdarkOptions3",
+			"page": 3,
+			"colLabels": [
+				"1d6",
+				"You First Encountered Your Spores When..."
+			],
+			"colStyles": [
+				"col-2 text-center",
+				"col-10"
+			],
+			"rows": [
+				[
+					"1",
+					"You ingested a mushroom you definitely shouldn't have."
+				],
+				[
+					"2",
+					"You searched a rotting corpse and inhaled the burst of spores that erupted from its chest."
+				],
+				[
+					"3",
+					"An aging archdruid passed their spores\u2014and their duty to propagate the spores\u2014on to you."
+				],
+				[
+					"4",
+					"You participated in a myconid melding ceremony."
+				],
+				[
+					"5",
+					"You died, but you were brought back to life by mysterious spores."
+				],
+				[
+					"6",
+					"You've traveled through regions of the Underdark inhabited by Psilofyr the Spore Lord, and some of the spores you encountered there came home with you."
+				]
+			]
+		}
+	],
+	"book": [
+		{
+			"name": "Unearthed Arcana 2026: Underdark Options 3",
+			"id": "XUA2026UnderdarkOptions3",
+			"source": "XUA2026UnderdarkOptions3",
+			"group": "prerelease",
+			"cover": {
+				"type": "external",
+				"url": "https://raw.githubusercontent.com/TheGiddyLimit/unearthed-arcana-img/main/img/XUA2026UnderdarkOptions3/cover.webp"
+			},
+			"published": "2026-12-10",
+			"author": "Wizards of the Coast",
+			"contents": [
+				{
+					"name": "Unearthed Arcana 2026: Underdark Options 3",
+					"headers": [
+						"What's Inside",
+						{
+							"header": "Path of Irradiance (Barbarian)",
+							"depth": 1,
+							"statblock": true,
+							"tag": "subclass",
+							"uid": "irradiance|barbarian|xphb|XUA2026UnderdarkOptions3"
+						},
+						{
+							"header": "Freedom Domain (Cleric)",
+							"depth": 1,
+							"statblock": true,
+							"tag": "subclass",
+							"uid": "freedom|cleric|xphb|XUA2026UnderdarkOptions3"
+						},
+						{
+							"header": "Circle of Spores (Druid)",
+							"depth": 1,
+							"statblock": true,
+							"tag": "subclass",
+							"uid": "spores|druid|xphb|XUA2026UnderdarkOptions3"
+						},
+						{
+							"header": "Imaskarcanist (Wizard)",
+							"depth": 1,
+							"statblock": true,
+							"tag": "subclass",
+							"uid": "imaskarcanist|wizard|xphb|XUA2026UnderdarkOptions3"
+						}
+					]
+				}
+			]
+		}
+	],
+	"bookData": [
+		{
+			"id": "XUA2026UnderdarkOptions3",
+			"source": "XUA2026UnderdarkOptions3",
+			"data": [
+				{
+					"type": "section",
+					"name": "Unearthed Arcana 2026: Underdark Options 3",
+					"page": 1,
+					"entries": [
+						"This playtest document is part of a series of {@i Unearthed Arcana} articles that present material designed for upcoming products. The material here uses the rules in the {@book Player's Handbook|XPHB}.",
+						{
+							"type": "section",
+							"name": "What's Inside",
+							"page": 1,
+							"entries": [
+								"This document presents four new subclasses:",
+								{
+									"type": "list",
+									"items": [
+										"{@class Barbarian|XPHB} ({@class Barbarian|XPHB|Path of Irradiance|Irradiance|XUA2026UnderdarkOptions3})",
+										"{@class Cleric|XPHB} ({@class Cleric|XPHB|Freedom Domain|Freedom|XUA2026UnderdarkOptions3})",
+										"{@class Druid|XPHB} ({@class Druid|XPHB|Circle of Spores|Spores|XUA2026UnderdarkOptions3})",
+										"{@class Wizard|XPHB} ({@class Wizard|XPHB|Imaskarcanist|Imaskarcanist|XUA2026UnderdarkOptions3})"
+									]
+								},
+								{
+									"type": "inset",
+									"name": "This Is Playtest Material",
+									"page": 1,
+									"entries": [
+										"This article is presented for playtesting and feedback. The options here are experimental and in draft form. They aren't officially part of the game. Your feedback will help determine whether we adopt it as official.",
+										{
+											"type": "list",
+											"page": 1,
+											"style": "list-hang-notitle",
+											"items": [
+												{
+													"type": "item",
+													"name": "How to Playtest This UA",
+													"entries": [
+														"We invite you to try out this material in play. To play with this material, you may either incorporate it into your campaign or run one or more special playtest sessions. For such a session, you may create an adventure of your own or use a short adventure from a source like {@adventure Dragon Delves|DrDe-BD}."
+													]
+												},
+												{
+													"type": "item",
+													"name": "Power Level",
+													"entries": [
+														"The character options you read here might be more or less powerful than options in the {@book Player's Handbook|XPHB}. If a design survives playtesting, we adjust its power to the desirable level before publication. This means an option could be more or less powerful in its final form."
+													]
+												},
+												{
+													"type": "item",
+													"name": "Feedback",
+													"entries": [
+														"The best way for you to give us feedback on this material is in the survey we'll release on D&D Beyond. If we make this material official, it will be refined based on your feedback, and then it will appear in a D&D book.",
+														"Providing feedback on this document is one way you can help shape the future of D&D!"
+													]
+												}
+											]
+										}
+									],
+									"id": "002"
+								}
+							],
+							"id": "001"
+						},
+						{
+							"type": "section",
+							"page": 1,
+							"entries": [
+								{
+									"type": "entries",
+									"name": "Path Of Irradiance (Barbarian)",
+									"page": 1,
+									"entries": [
+										{
+											"type": "statblock",
+											"tag": "subclassFluff",
+											"name": "Path Of Irradiance",
+											"shortName": "Irradiance",
+											"className": "Barbarian",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 1
+										},
+										{
+											"type": "statblock",
+											"tag": "subclass",
+											"name": "Path Of Irradiance",
+											"shortName": "Irradiance",
+											"className": "Barbarian",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 1
+										}
+									],
+									"id": "004"
+								},
+								{
+									"type": "entries",
+									"name": "Freedom Domain (Cleric)",
+									"page": 2,
+									"entries": [
+										{
+											"type": "statblock",
+											"tag": "subclassFluff",
+											"name": "Freedom Domain",
+											"shortName": "Freedom",
+											"className": "Cleric",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 2
+										},
+										{
+											"type": "statblock",
+											"tag": "subclass",
+											"name": "Freedom Domain",
+											"shortName": "Freedom",
+											"className": "Cleric",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 2
+										}
+									],
+									"id": "005"
+								},
+								{
+									"type": "entries",
+									"name": "Circle of Spores (Druid)",
+									"page": 3,
+									"entries": [
+										{
+											"type": "statblock",
+											"tag": "subclassFluff",
+											"name": "Circle of Spores",
+											"shortName": "Spores",
+											"className": "Druid",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 3
+										},
+										{
+											"type": "statblock",
+											"tag": "subclass",
+											"name": "Circle of Spores",
+											"shortName": "Spores",
+											"className": "Druid",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 3
+										}
+									],
+									"id": "006"
+								},
+								{
+									"type": "entries",
+									"name": "Imaskarcanist (Wizard)",
+									"page": 5,
+									"entries": [
+										{
+											"type": "statblock",
+											"tag": "subclassFluff",
+											"name": "Imaskarcanist",
+											"shortName": "Imaskarcanist",
+											"className": "Wizard",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 5
+										},
+										{
+											"type": "statblock",
+											"tag": "subclass",
+											"name": "Imaskarcanist",
+											"shortName": "Imaskarcanist",
+											"className": "Wizard",
+											"classSource": "XPHB",
+											"source": "XUA2026UnderdarkOptions3",
+											"page": 5
+										}
+									],
+									"id": "007"
+								}
+							],
+							"id": "003"
+						}
+					],
+					"id": "000"
+				}
+			]
+		}
+	]
+}

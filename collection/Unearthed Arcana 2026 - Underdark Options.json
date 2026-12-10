@@ -20,8 +20,8 @@
 		"edition": "one",
 		"status": "ready",
 		"dateAdded": 1787248083,
-		"dateLastModified": 1787260967,
-		"_dateLastModifiedHash": "a876eaa6c8"
+		"dateLastModified": 1796932807,
+		"_dateLastModifiedHash": "2a9fb29a77"
 	},
 	"subclass": [
 		{
@@ -100,6 +100,10 @@
 					}
 				}
 			],
+			"isReprinted": true,
+			"reprintedAs": [
+				"Imaskarcanist|Wizard|XPHB|XUA2026UnderdarkOptions3"
+			],
 			"subclassSpells": [
 				"glyph of warding|XPHB"
 			],
@@ -118,6 +122,10 @@
 			"className": "Barbarian",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
+			"reprintedAs": [
+				"Irradiance|Barbarian|XPHB|XUA2026UnderdarkOptions3"
+			],
 			"subclassFeatures": [
 				"Path of Unlight|Barbarian|XPHB|Unlight|XUA2026UnderdarkOptions|3|XUA2026UnderdarkOptions",
 				"Unlight Revelation|Barbarian|XPHB|Unlight|XUA2026UnderdarkOptions|6|XUA2026UnderdarkOptions",
