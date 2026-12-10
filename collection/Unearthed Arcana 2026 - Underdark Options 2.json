@@ -31,6 +31,10 @@
 			"className": "Druid",
 			"classSource": "XPHB",
 			"page": 2,
+			"isReprinted": true,
+			"reprintedAs": [
+				"Spores|Druid|XPHB|XUA2026UnderdarkOptions3"
+			],
 			"additionalSpells": [
 				{
 					"prepared": {
@@ -136,6 +140,10 @@
 			"className": "Cleric",
 			"classSource": "XPHB",
 			"page": 1,
+			"isReprinted": true,
+			"reprintedAs": [
+				"Freedom|Cleric|XPHB|XUA2026UnderdarkOptions3"
+			],
 			"additionalSpells": [
 				{
 					"prepared": {
